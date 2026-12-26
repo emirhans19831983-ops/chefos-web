@@ -1,0 +1,6 @@
+{
+  "name": "ChefOS — Restoran & Kafe Otomasyon Sistemi",
+  "description": "Pek-Mak Yazılım Teknolojileri güvencesiyle kafe, restoran, pastane ve zincir yeme-içme işletmeleri için QR menü, adisyon, KDS mutfak ekranı ve stok yönetimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
